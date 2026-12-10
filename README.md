@@ -13,7 +13,7 @@ real places — while you stay in control of every single change.
 Most tools generate a plan and call it done. VoyageMind stays with you through the whole
 journey:
 
-- **Three ways to plan** — let the AI plan everything (Mode A), build every day yourself on a
+- *Three ways to plan* — let the AI plan everything (Mode A), build every day yourself on a
   drag-and-drop timeline (Mode B), or build while the copilot rides shotgun (Mode C).
 - **A copilot that asks permission** — it detects schedule conflicts, rain forecasts and
   budget overruns, then *proposes* fixes as cards you accept, reject or edit. It never
